@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { setTimeout as delay } from "node:timers/promises";
-import { load } from "cheerio";
+import { load } from "./html-selection";
 import { z } from "zod";
 import { db } from "./db";
 import { HttpError, rateLimit } from "./security";
