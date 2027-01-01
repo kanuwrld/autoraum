@@ -1,4 +1,4 @@
-import { load } from "cheerio";
+import { load } from "./html-selection";
 import { z } from "zod";
 import { HttpError } from "./security";
 import { listingInputSchema, type ListingInput } from "./validation";
